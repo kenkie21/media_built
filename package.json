@@ -1,0 +1,20 @@
+{
+  "name": "huala-rewards",
+  "version": "0.1.0",
+  "description": "Modul Star Point Huala: dompet bintang, evaluasi kuis + reward, tukar sesi tanpa iklan, dan stiker WhatsApp karakter.",
+  "type": "module",
+  "main": "src/rewards/index.ts",
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "5.9"
+  }
+}
